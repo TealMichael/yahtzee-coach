@@ -1,0 +1,421 @@
+state_index,state_key,origin,player_profile,turns_played,stage,open_count,bonus_status,upper_total,upper_pace_gap,yahtzee_status,ones,twos,threes,fours,fives,sixes,three_of_a_kind,four_of_a_kind,full_house,small_straight,large_straight,yahtzee,chance
+0,255,Curated Edge Case,curated,5,Midgame,8,On Pace,0,0,Zeroed,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,25,30,40,0,20
+1,1535,Curated Edge Case,curated,3,Opening,10,On Pace,0,0,Zeroed,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,30,OPEN,0,21
+2,1791,Curated Edge Case,curated,3,Opening,10,On Pace,0,0,Zeroed,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,0,OPEN,OPEN,0,23
+3,2047,Curated Edge Case,curated,2,Opening,11,On Pace,0,0,Zeroed,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,0,23
+4,2303,Simulated Game,regular,4,Midgame,9,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,25,30,40,OPEN,16
+5,3071,Simulated Game,regular,2,Opening,11,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,40,OPEN,14
+6,3327,Simulated Game,regular,3,Opening,10,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,25,30,OPEN,OPEN,16
+7,3647,Simulated Game,regular,4,Midgame,9,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,17,11,25,OPEN,OPEN,OPEN,26
+8,3775,Simulated Game,regular,3,Opening,10,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,14,OPEN,25,OPEN,OPEN,OPEN,10
+9,3839,Simulated Game,regular,2,Opening,11,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,25,OPEN,OPEN,OPEN,10
+10,3903,Simulated Game,regular,3,Opening,10,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,17,11,OPEN,OPEN,OPEN,OPEN,26
+11,3967,Simulated Game,regular,2,Opening,11,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,26,OPEN,OPEN,OPEN,OPEN,18
+12,4095,Simulated Game,regular,1,Opening,12,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,13
+13,4863,Curated Edge Case,curated,3,Opening,10,On Pace,0,0,Zeroed,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,25,OPEN,40,0,OPEN
+14,5823,Curated Edge Case,curated,3,Opening,10,On Pace,0,0,Zeroed,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,20,OPEN,25,OPEN,OPEN,0,OPEN
+15,6207,Curated Edge Case,curated,5,Midgame,8,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,0,0,0,30,40,OPEN,OPEN
+16,6399,Simulated Game,strong,3,Opening,10,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,25,30,40,OPEN,OPEN
+17,6591,Simulated Game,regular,3,Opening,10,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,11,OPEN,OPEN,30,40,OPEN,OPEN
+18,6655,Simulated Game,regular,2,Opening,11,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,30,40,OPEN,OPEN
+19,7167,Simulated Game,regular,1,Opening,12,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,40,OPEN,OPEN
+20,7295,Simulated Game,regular,3,Opening,10,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,25,25,30,OPEN,OPEN,OPEN
+21,7487,Simulated Game,regular,3,Opening,10,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,11,29,OPEN,30,OPEN,OPEN,OPEN
+22,7679,Simulated Game,regular,1,Opening,12,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,30,OPEN,OPEN,OPEN
+23,7743,Simulated Game,regular,3,Opening,10,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,20,16,25,OPEN,OPEN,OPEN,OPEN
+24,7871,Simulated Game,regular,2,Opening,11,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,25,OPEN,25,OPEN,OPEN,OPEN,OPEN
+25,7935,Simulated Game,regular,1,Opening,12,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,25,OPEN,OPEN,OPEN,OPEN
+26,7999,Simulated Game,regular,2,Opening,11,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,28,29,OPEN,OPEN,OPEN,OPEN,OPEN
+27,8063,Simulated Game,regular,1,Opening,12,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,7,OPEN,OPEN,OPEN,OPEN,OPEN
+28,8127,Simulated Game,regular,1,Opening,12,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,26,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+29,8191,Simulated Game,regular,0,Opening,13,On Pace,0,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+30,32766,Simulated Game,regular,1,Opening,12,On Pace,3,0,Open,3,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+31,36348,Simulated Game,regular,4,Midgame,9,On Pace,4,-5,Open,0,4,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,30,OPEN,OPEN,19
+32,36789,Simulated Game,messy,4,Midgame,9,Under Pressure,4,-14,Open,OPEN,0,OPEN,4,OPEN,OPEN,26,OPEN,OPEN,OPEN,OPEN,OPEN,19
+33,36860,Simulated Game,regular,3,Opening,10,On Pace,4,-5,Open,0,4,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,20
+34,40700,Simulated Game,regular,3,Opening,10,On Pace,4,-5,Open,0,4,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,25,OPEN,OPEN,OPEN,OPEN
+35,69366,Simulated Game,regular,4,Midgame,9,On Pace,8,-7,Open,0,OPEN,OPEN,8,OPEN,OPEN,OPEN,OPEN,25,OPEN,OPEN,OPEN,22
+36,73144,Simulated Game,messy,5,Midgame,8,Under Pressure,8,-10,Open,2,0,6,OPEN,OPEN,OPEN,23,OPEN,OPEN,30,OPEN,OPEN,OPEN
+37,77564,Curated Edge Case,curated,4,Midgame,9,On Pace,9,0,Open,3,6,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,25,OPEN,OPEN,OPEN,23
+38,77628,Simulated Game,regular,5,Midgame,8,On Pace,9,0,Open,1,8,OPEN,OPEN,OPEN,OPEN,7,6,OPEN,OPEN,OPEN,OPEN,22
+39,77804,Simulated Game,messy,4,Midgame,9,Under Pressure,9,-15,Open,0,4,OPEN,OPEN,5,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,14
+40,80380,Curated Edge Case,curated,4,Midgame,9,On Pace,9,0,Open,3,6,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,30,40,OPEN,OPEN
+41,81968,Simulated Game,messy,11,True Endgame,2,Under Pressure,10,-20,Zeroed,0,2,0,8,OPEN,OPEN,28,0,25,30,0,0,21
+42,90104,Curated Edge Case,curated,3,Opening,10,Under Pressure,10,-8,Open,0,4,6,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+43,93944,Curated Edge Case,curated,5,Midgame,8,On Pace,11,-7,Open,0,2,9,OPEN,OPEN,OPEN,OPEN,OPEN,25,OPEN,OPEN,OPEN,23
+44,101288,Simulated Game,strong,7,Midgame,6,Dead,12,-21,Open,1,2,9,OPEN,0,OPEN,27,OPEN,OPEN,OPEN,40,OPEN,15
+45,102323,Simulated Game,messy,4,Midgame,9,Under Pressure,12,-9,Open,OPEN,OPEN,0,12,OPEN,OPEN,13,OPEN,OPEN,OPEN,OPEN,OPEN,15
+46,106167,Simulated Game,regular,3,Opening,10,On Pace,12,0,Open,OPEN,OPEN,OPEN,12,OPEN,OPEN,25,OPEN,25,OPEN,OPEN,OPEN,OPEN
+47,106230,Curated Edge Case,curated,3,Opening,10,On Pace,12,-3,Open,0,OPEN,OPEN,12,OPEN,OPEN,OPEN,OPEN,25,OPEN,OPEN,OPEN,OPEN
+48,110486,Simulated Game,messy,5,Midgame,8,Under Pressure,13,-20,Open,1,OPEN,OPEN,0,OPEN,12,27,OPEN,OPEN,OPEN,OPEN,OPEN,21
+49,112632,Curated Edge Case,curated,4,Midgame,9,On Pace,13,-5,Zeroed,3,4,6,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,0,OPEN
+50,114425,Curated Edge Case,curated,3,Opening,10,On Pace,13,-2,Open,OPEN,4,9,OPEN,OPEN,OPEN,OPEN,OPEN,0,OPEN,OPEN,OPEN,OPEN
+51,118307,Simulated Game,regular,7,Midgame,6,Dead,14,-22,Open,OPEN,OPEN,6,8,0,OPEN,10,26,25,OPEN,OPEN,OPEN,18
+52,122264,Simulated Game,messy,6,Midgame,7,Dead,14,-22,Open,2,0,6,OPEN,OPEN,6,23,OPEN,OPEN,30,OPEN,OPEN,OPEN
+53,126248,Simulated Game,messy,8,Late Game,5,Under Pressure,15,-18,Open,2,2,6,OPEN,5,OPEN,12,0,OPEN,30,OPEN,OPEN,19
+54,126946,Simulated Game,messy,5,Midgame,8,Dead,15,-24,Open,2,OPEN,0,8,5,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,18
+55,130553,Curated Edge Case,curated,3,Opening,10,On Pace,15,0,Open,OPEN,6,9,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,30,OPEN,OPEN,OPEN
+56,130936,Curated Edge Case,curated,4,Midgame,9,On Pace,15,-3,Open,3,6,6,OPEN,OPEN,OPEN,OPEN,0,OPEN,OPEN,OPEN,OPEN,OPEN
+57,134490,Simulated Game,messy,6,Midgame,7,Under Pressure,16,-14,Open,1,OPEN,3,OPEN,OPEN,12,OPEN,0,OPEN,30,OPEN,OPEN,15
+58,134900,Simulated Game,regular,5,Midgame,8,On Pace,16,-5,Open,0,4,OPEN,12,OPEN,OPEN,OPEN,OPEN,25,OPEN,OPEN,OPEN,26
+59,135044,Simulated Game,messy,7,Midgame,6,Dead,16,-38,Open,2,4,OPEN,4,0,6,7,OPEN,OPEN,OPEN,OPEN,OPEN,24
+60,137204,Curated Edge Case,curated,4,Midgame,9,On Pace,16,-5,Zeroed,0,4,OPEN,12,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,0,OPEN
+61,141328,Simulated Game,regular,11,True Endgame,2,Dead,17,-31,Open,1,2,6,8,OPEN,0,19,18,25,30,40,OPEN,23
+62,141849,Simulated Game,messy,8,Late Game,5,Under Pressure,17,-16,Open,OPEN,2,3,OPEN,OPEN,12,14,0,25,OPEN,40,OPEN,22
+63,142232,Simulated Game,regular,7,Midgame,6,Dead,17,-19,Open,0,2,3,OPEN,OPEN,12,17,OPEN,OPEN,OPEN,40,OPEN,21
+64,142243,Simulated Game,strong,6,Midgame,7,Dead,17,-19,Open,OPEN,OPEN,9,8,0,OPEN,12,OPEN,OPEN,OPEN,40,OPEN,23
+65,142548,Simulated Game,strong,7,Midgame,6,Dead,17,-22,Open,1,4,OPEN,0,OPEN,12,OPEN,OPEN,25,30,OPEN,OPEN,18
+66,143342,Simulated Game,regular,3,Opening,10,On Pace,17,-1,Open,2,OPEN,OPEN,OPEN,15,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,16
+67,147444,Curated Edge Case,curated,3,Opening,10,On Pace,17,-4,Open,3,6,OPEN,8,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+68,150540,Simulated Game,messy,9,Late Game,4,Dead,18,-24,Open,0,2,OPEN,OPEN,10,6,20,26,25,30,OPEN,OPEN,19
+69,151527,Simulated Game,regular,3,Opening,10,Under Pressure,18,-9,Open,OPEN,OPEN,OPEN,8,10,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,26
+70,151544,Curated Edge Case,curated,4,Midgame,9,On Pace,18,0,Open,3,6,9,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,21
+71,154104,Curated Edge Case,curated,5,Midgame,8,On Pace,18,0,Open,3,6,9,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,30,40,OPEN,OPEN
+72,154335,Simulated Game,regular,3,Opening,10,On Pace,18,0,Open,OPEN,OPEN,OPEN,OPEN,OPEN,18,OPEN,OPEN,25,OPEN,40,OPEN,OPEN
+73,155640,Curated Edge Case,curated,3,Opening,10,On Pace,18,0,Open,3,6,9,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+74,157728,Simulated Game,strong,11,True Endgame,2,Dead,19,-26,Open,1,4,6,8,0,OPEN,26,29,25,30,40,OPEN,18
+75,163500,Simulated Game,messy,5,Midgame,8,On Pace,19,-5,Open,3,6,OPEN,OPEN,10,OPEN,0,OPEN,25,OPEN,OPEN,OPEN,OPEN
+76,163746,Simulated Game,messy,5,Midgame,8,Dead,19,-20,Open,2,OPEN,0,12,5,OPEN,27,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+77,163888,Simulated Game,messy,11,True Endgame,2,Under Pressure,20,-10,Zeroed,0,2,6,12,OPEN,OPEN,18,0,25,30,0,0,15
+78,164880,Simulated Game,regular,11,True Endgame,2,Dead,20,-28,Zeroed,1,2,3,8,OPEN,6,12,23,25,30,OPEN,0,25
+79,165040,Simulated Game,regular,9,Late Game,4,Under Pressure,20,-10,Zeroed,2,4,6,8,OPEN,OPEN,10,OPEN,25,30,OPEN,0,19
+80,165424,Simulated Game,messy,9,Late Game,4,Under Pressure,20,-10,Zeroed,4,2,6,8,OPEN,OPEN,11,28,25,OPEN,OPEN,0,11
+81,166835,Simulated Game,messy,5,Midgame,8,On Pace,20,-1,Open,OPEN,OPEN,12,8,OPEN,OPEN,0,OPEN,OPEN,OPEN,40,OPEN,19
+82,167841,Simulated Game,regular,6,Midgame,7,Dead,20,-22,Open,OPEN,6,0,4,10,OPEN,25,OPEN,OPEN,OPEN,OPEN,OPEN,19
+83,171975,Simulated Game,messy,3,Opening,10,Dead,20,-25,Open,OPEN,OPEN,OPEN,4,10,6,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+84,171987,Simulated Game,messy,3,Opening,10,Dead,20,-19,Open,OPEN,OPEN,0,8,OPEN,12,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+85,175505,Simulated Game,messy,7,Midgame,6,Dead,21,-24,Open,OPEN,4,3,8,OPEN,6,10,OPEN,OPEN,0,OPEN,OPEN,19
+86,179444,Curated Edge Case,curated,5,Midgame,8,On Pace,21,0,Open,3,6,OPEN,12,OPEN,OPEN,OPEN,OPEN,25,30,OPEN,OPEN,OPEN
+87,179604,Simulated Game,messy,6,Midgame,7,Dead,21,-18,Open,1,0,OPEN,8,OPEN,12,20,OPEN,OPEN,30,OPEN,OPEN,OPEN
+88,184271,Simulated Game,regular,3,Opening,10,Under Pressure,22,-11,Open,OPEN,OPEN,OPEN,OPEN,10,12,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,14
+89,188363,Simulated Game,messy,3,Opening,10,Dead,22,-20,Open,OPEN,OPEN,0,OPEN,10,12,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+90,188640,Simulated Game,regular,10,Late Game,3,Dead,23,-22,Zeroed,1,2,6,4,10,OPEN,OPEN,OPEN,25,30,40,0,21
+91,192487,Simulated Game,regular,3,Opening,10,On Pace,23,-4,Open,OPEN,OPEN,OPEN,8,15,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,16
+92,199464,Simulated Game,strong,8,Late Game,5,Under Pressure,24,-9,Open,0,8,6,OPEN,10,OPEN,24,18,OPEN,OPEN,40,OPEN,24
+93,199849,Simulated Game,messy,7,Midgame,6,On Pace,24,-6,Open,OPEN,6,3,OPEN,15,OPEN,0,OPEN,25,30,OPEN,OPEN,21
+94,200160,Simulated Game,regular,7,Midgame,6,Dead,24,-21,Open,2,4,0,8,10,OPEN,OPEN,OPEN,OPEN,30,OPEN,OPEN,16
+95,204710,Simulated Game,messy,4,Midgame,9,On Pace,24,-6,Open,0,OPEN,OPEN,4,20,OPEN,19,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+96,204836,Simulated Game,messy,11,True Endgame,2,Under Pressure,25,-11,Zeroed,1,6,OPEN,8,10,OPEN,19,0,0,30,0,0,18
+97,205025,Simulated Game,messy,9,Late Game,4,Dead,25,-17,Zeroed,OPEN,4,3,8,10,OPEN,OPEN,OPEN,25,30,40,0,18
+98,205848,Simulated Game,messy,10,Late Game,3,Under Pressure,25,-11,Zeroed,1,6,6,OPEN,OPEN,12,22,26,25,30,OPEN,0,26
+99,206472,Simulated Game,messy,9,Late Game,4,Dead,25,-26,Zeroed,3,2,3,OPEN,5,12,11,OPEN,25,OPEN,OPEN,0,21
+100,206986,Simulated Game,messy,9,Late Game,4,Dead,25,-20,Open,0,OPEN,3,OPEN,10,12,28,OPEN,25,30,40,OPEN,20
+101,207360,Simulated Game,regular,11,True Endgame,2,Dead,25,-38,Open,1,2,6,0,10,6,27,11,25,OPEN,40,OPEN,25
+102,208164,Simulated Game,messy,8,Late Game,5,Under Pressure,25,-11,Open,0,2,OPEN,8,15,OPEN,25,17,OPEN,30,OPEN,OPEN,18
+103,208623,Simulated Game,strong,3,Opening,10,Ahead,25,10,Open,OPEN,OPEN,OPEN,OPEN,25,OPEN,OPEN,OPEN,25,OPEN,OPEN,OPEN,17
+104,212498,Simulated Game,messy,7,Midgame,6,Dead,25,-17,Open,0,OPEN,9,4,OPEN,12,8,6,25,OPEN,OPEN,OPEN,OPEN
+105,212946,Simulated Game,messy,4,Midgame,9,Dead,25,-17,Open,0,OPEN,3,16,OPEN,6,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+106,214156,Simulated Game,messy,9,Late Game,4,Dead,26,-16,Zeroed,2,2,OPEN,OPEN,10,12,19,OPEN,25,30,OPEN,0,19
+107,214162,Simulated Game,regular,9,Late Game,4,Dead,26,-16,Zeroed,1,OPEN,3,4,OPEN,18,19,OPEN,25,30,OPEN,0,27
+108,215761,Simulated Game,strong,7,Midgame,6,Dead,26,-19,Open,OPEN,0,6,8,OPEN,12,OPEN,OPEN,25,OPEN,40,OPEN,18
+109,216612,Simulated Game,messy,8,Late Game,5,Under Pressure,26,-10,Open,0,2,OPEN,4,20,OPEN,11,25,25,OPEN,OPEN,OPEN,17
+110,216962,Simulated Game,messy,7,Midgame,6,Dead,26,-31,Open,1,OPEN,9,4,0,12,25,OPEN,OPEN,OPEN,OPEN,OPEN,20
+111,221220,Simulated Game,strong,11,True Endgame,2,Under Pressure,27,-9,Zeroed,3,2,OPEN,12,10,OPEN,11,12,25,30,40,0,17
+112,223360,Simulated Game,regular,11,True Endgame,2,Dead,27,-36,Open,1,2,3,16,5,0,19,OPEN,25,30,40,OPEN,15
+113,224705,Simulated Game,messy,7,Midgame,6,Dead,27,-33,Open,OPEN,2,3,0,10,12,OPEN,OPEN,OPEN,30,OPEN,OPEN,26
+114,225769,Curated Edge Case,curated,6,Midgame,7,On Pace,27,-3,Zeroed,OPEN,6,6,OPEN,15,OPEN,OPEN,OPEN,OPEN,30,40,0,OPEN
+115,228330,Curated Edge Case,curated,4,Midgame,9,On Pace,27,0,Open,3,OPEN,9,OPEN,15,OPEN,OPEN,OPEN,OPEN,OPEN,40,OPEN,OPEN
+116,228839,Curated Edge Case,curated,3,Opening,10,On Pace,27,0,Open,OPEN,OPEN,OPEN,12,15,OPEN,OPEN,OPEN,OPEN,30,OPEN,OPEN,OPEN
+117,229394,Simulated Game,messy,11,True Endgame,2,Under Pressure,28,-14,Zeroed,2,OPEN,6,8,OPEN,12,16,0,0,30,0,0,18
+118,229600,Simulated Game,messy,10,Late Game,3,Dead,28,-17,Zeroed,3,4,3,8,10,OPEN,OPEN,OPEN,25,30,40,0,18
+119,230417,Simulated Game,regular,10,Late Game,3,Dead,28,-17,Zeroed,OPEN,2,6,8,OPEN,12,10,27,25,30,OPEN,0,24
+120,230561,Simulated Game,regular,9,Late Game,4,Under Pressure,28,-14,Zeroed,OPEN,4,6,8,10,OPEN,11,OPEN,25,30,OPEN,0,16
+121,236495,Curated Edge Case,curated,3,Opening,10,On Pace,28,-5,Open,OPEN,OPEN,OPEN,OPEN,10,18,OPEN,OPEN,OPEN,OPEN,40,OPEN,OPEN
+122,237968,Simulated Game,regular,10,Late Game,3,Dead,29,-19,Zeroed,1,4,6,12,OPEN,6,13,OPEN,OPEN,30,40,0,22
+123,239232,Simulated Game,messy,10,Late Game,3,Dead,29,-34,Zeroed,3,2,3,4,5,12,11,OPEN,25,OPEN,OPEN,0,21
+124,239778,Simulated Game,messy,9,Late Game,4,Under Pressure,29,-10,Open,3,OPEN,0,16,10,OPEN,17,OPEN,25,30,40,OPEN,26
+125,241174,Curated Edge Case,curated,7,Midgame,6,On Pace,29,-4,Open,3,OPEN,OPEN,8,OPEN,18,20,0,25,OPEN,OPEN,OPEN,22
+126,241538,Simulated Game,strong,7,Midgame,6,Dead,29,-28,Open,1,OPEN,6,0,10,12,25,OPEN,OPEN,OPEN,OPEN,OPEN,14
+127,245674,Simulated Game,messy,4,Midgame,9,On Pace,29,2,Open,0,OPEN,9,OPEN,20,OPEN,21,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+128,245677,Simulated Game,strong,3,Opening,10,Ahead,29,8,Open,OPEN,4,OPEN,OPEN,25,OPEN,13,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+129,245794,Simulated Game,regular,11,True Endgame,2,Under Pressure,30,-9,Zeroed,1,OPEN,6,8,15,OPEN,19,12,25,30,40,0,17
+130,246306,Simulated Game,regular,10,Late Game,3,Under Pressure,30,-9,Zeroed,1,OPEN,6,8,15,OPEN,19,12,25,OPEN,40,0,17
+131,246790,Simulated Game,messy,10,Late Game,3,Dead,30,-18,Zeroed,1,OPEN,OPEN,8,15,6,20,7,25,30,OPEN,0,28
+132,246800,Simulated Game,regular,11,True Endgame,2,Dead,30,-18,Zeroed,2,2,6,8,OPEN,12,10,27,25,30,OPEN,0,24
+133,247824,Simulated Game,regular,11,True Endgame,2,Dead,30,-18,Open,3,0,3,12,OPEN,12,13,13,25,30,40,OPEN,23
+134,248990,Simulated Game,regular,6,Midgame,7,Ahead,30,9,Open,0,OPEN,OPEN,OPEN,OPEN,30,9,OPEN,25,30,OPEN,OPEN,21
+135,249242,Simulated Game,strong,6,Midgame,7,On Pace,30,0,Open,0,OPEN,12,OPEN,OPEN,18,27,OPEN,OPEN,30,OPEN,OPEN,14
+136,249502,Simulated Game,regular,5,Midgame,8,Ahead,30,9,Open,0,OPEN,OPEN,OPEN,OPEN,30,9,OPEN,25,OPEN,OPEN,OPEN,21
+137,249544,Simulated Game,messy,7,Midgame,6,Dead,30,-21,Open,1,4,3,OPEN,10,12,OPEN,OPEN,0,OPEN,OPEN,OPEN,21
+138,249553,Simulated Game,regular,6,Midgame,7,Dead,30,-15,Open,OPEN,0,6,12,OPEN,12,OPEN,OPEN,25,OPEN,OPEN,OPEN,22
+139,249631,Simulated Game,regular,4,Midgame,9,Ahead,30,12,Open,OPEN,OPEN,OPEN,OPEN,OPEN,30,0,20,OPEN,OPEN,OPEN,OPEN,17
+140,249730,Simulated Game,regular,7,Midgame,6,Dead,30,-27,Open,2,OPEN,6,0,10,12,18,OPEN,OPEN,OPEN,OPEN,OPEN,10
+141,249758,Simulated Game,regular,4,Midgame,9,Ahead,30,9,Open,0,OPEN,OPEN,OPEN,OPEN,30,9,OPEN,OPEN,OPEN,OPEN,OPEN,21
+142,249840,Curated Edge Case,curated,5,Midgame,8,On Pace,30,0,Open,3,6,9,12,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,22
+143,253936,Curated Edge Case,curated,4,Midgame,9,On Pace,30,0,Open,3,6,9,12,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+144,256018,Simulated Game,messy,10,Late Game,3,Under Pressure,31,-11,Open,2,OPEN,3,8,OPEN,18,26,0,25,30,40,OPEN,16
+145,256652,Simulated Game,messy,8,Late Game,5,Under Pressure,31,-11,Open,1,2,OPEN,OPEN,10,18,16,OPEN,25,OPEN,0,OPEN,22
+146,257984,Simulated Game,messy,7,Midgame,6,Dead,31,-32,Open,0,2,3,4,10,12,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,10
+147,264196,Simulated Game,regular,11,True Endgame,2,Dead,32,-22,Open,2,2,OPEN,16,0,12,24,27,25,30,40,OPEN,25
+148,264215,Simulated Game,messy,8,Late Game,5,On Pace,32,2,Open,OPEN,OPEN,OPEN,8,OPEN,24,7,0,25,30,40,OPEN,15
+149,264228,Simulated Game,strong,10,Late Game,3,On Pace,32,-4,Open,1,0,OPEN,16,15,OPEN,27,20,25,30,40,OPEN,25
+150,268304,Simulated Game,regular,10,Late Game,3,Dead,32,-16,Open,0,0,12,8,OPEN,12,18,27,25,30,40,OPEN,OPEN
+151,270368,Simulated Game,strong,12,True Endgame,1,Under Pressure,33,-12,Zeroed,4,2,9,8,10,OPEN,11,17,25,30,40,0,23
+152,271392,Simulated Game,strong,11,True Endgame,2,Under Pressure,33,-12,Zeroed,3,0,12,8,10,OPEN,18,0,25,30,OPEN,0,18
+153,271880,Simulated Game,messy,10,Late Game,3,Dead,33,-18,Zeroed,2,2,6,OPEN,5,18,8,13,25,OPEN,OPEN,0,19
+154,271904,Simulated Game,regular,10,Late Game,3,Under Pressure,33,-12,Zeroed,2,4,9,8,10,OPEN,21,19,25,OPEN,OPEN,0,21
+155,272921,Simulated Game,messy,8,Late Game,5,On Pace,33,0,Open,OPEN,6,9,OPEN,OPEN,18,10,18,25,OPEN,0,OPEN,19
+156,274127,Curated Edge Case,curated,4,Midgame,9,On Pace,33,0,Open,OPEN,OPEN,OPEN,OPEN,15,18,OPEN,OPEN,25,OPEN,OPEN,OPEN,23
+157,274383,Simulated Game,regular,3,Opening,10,On Pace,33,0,Open,OPEN,OPEN,OPEN,OPEN,15,18,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,23
+158,278536,Simulated Game,regular,12,True Endgame,1,Dead,34,-17,Zeroed,1,2,9,OPEN,10,12,8,26,25,30,40,0,26
+159,278665,Simulated Game,regular,10,Late Game,3,Dead,34,-14,Zeroed,OPEN,6,6,OPEN,10,12,25,OPEN,25,30,40,0,14
+160,279688,Simulated Game,regular,10,Late Game,3,Dead,34,-17,Zeroed,1,2,3,OPEN,10,18,14,OPEN,25,30,OPEN,0,10
+161,279696,Simulated Game,strong,10,Late Game,3,Dead,34,-14,Zeroed,1,4,3,8,OPEN,18,25,OPEN,25,30,OPEN,0,18
+162,280608,Simulated Game,regular,11,True Endgame,2,Under Pressure,34,-11,Open,0,4,12,8,10,OPEN,15,18,25,30,40,OPEN,20
+163,281613,Simulated Game,strong,8,Late Game,5,On Pace,34,-5,Open,OPEN,0,OPEN,OPEN,10,24,18,7,25,30,OPEN,OPEN,26
+164,286724,Simulated Game,strong,12,True Endgame,1,Dead,35,-19,Zeroed,2,2,OPEN,8,5,18,9,17,25,30,40,0,17
+165,286732,Simulated Game,regular,11,True Endgame,2,On Pace,35,-7,Zeroed,3,4,OPEN,OPEN,10,18,20,11,25,30,40,0,13
+166,286880,Simulated Game,messy,11,True Endgame,2,Under Pressure,35,-10,Zeroed,0,4,9,12,10,OPEN,17,OPEN,0,30,40,0,12
+167,290496,Simulated Game,messy,8,Late Game,5,Dead,35,-28,Open,2,2,3,0,10,18,OPEN,OPEN,25,OPEN,OPEN,OPEN,19
+168,294918,Simulated Game,regular,11,True Endgame,2,Dead,36,-12,Zeroed,1,OPEN,OPEN,8,15,12,24,17,25,30,40,0,19
+169,296964,Simulated Game,strong,11,True Endgame,2,Dead,36,-18,Open,0,2,OPEN,12,10,12,17,24,25,30,40,OPEN,19
+170,296992,Simulated Game,strong,11,True Endgame,2,Under Pressure,36,-9,Open,0,8,6,12,10,OPEN,24,18,25,30,40,OPEN,24
+171,297123,Curated Edge Case,curated,8,Late Game,5,On Pace,36,0,Open,OPEN,OPEN,9,12,15,OPEN,22,OPEN,25,30,40,OPEN,23
+172,298148,Simulated Game,strong,8,Late Game,5,On Pace,36,0,Open,0,4,OPEN,12,20,OPEN,15,OPEN,25,30,OPEN,OPEN,21
+173,303105,Simulated Game,strong,12,True Endgame,1,Dead,37,-23,Zeroed,OPEN,4,3,8,10,12,26,11,25,30,40,0,26
+174,305153,Simulated Game,strong,11,True Endgame,2,Dead,37,-23,Open,OPEN,6,6,8,5,12,18,7,25,30,0,OPEN,14
+175,305156,Simulated Game,strong,11,True Endgame,2,Dead,37,-17,Open,2,4,OPEN,8,5,18,20,26,25,30,0,OPEN,20
+176,306456,Simulated Game,messy,8,Late Game,5,On Pace,37,1,Open,1,6,6,OPEN,OPEN,24,0,26,OPEN,30,OPEN,OPEN,24
+177,306984,Simulated Game,strong,7,Midgame,6,On Pace,37,4,Open,0,8,9,OPEN,20,OPEN,26,18,OPEN,OPEN,OPEN,OPEN,17
+178,312448,Simulated Game,regular,11,True Endgame,2,Dead,38,-25,Zeroed,1,2,3,4,10,18,14,OPEN,25,30,OPEN,0,10
+179,313376,Simulated Game,regular,11,True Endgame,2,On Pace,38,-7,Open,0,4,6,8,20,OPEN,24,22,25,30,40,OPEN,22
+180,315351,Simulated Game,strong,3,Opening,10,Ahead,38,8,Open,OPEN,OPEN,OPEN,8,OPEN,30,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,13
+181,320672,Simulated Game,regular,10,Late Game,3,On Pace,39,-6,Zeroed,3,4,6,16,10,OPEN,22,OPEN,25,30,OPEN,0,21
+182,321537,Simulated Game,messy,11,True Endgame,2,Dead,39,-21,Open,OPEN,6,3,8,10,12,23,17,25,30,0,OPEN,17
+183,322569,Simulated Game,messy,9,Late Game,4,Under Pressure,39,-9,Open,OPEN,6,0,OPEN,15,18,14,24,25,30,OPEN,OPEN,19
+184,322577,Simulated Game,messy,9,Late Game,4,On Pace,39,-6,Open,OPEN,4,3,8,OPEN,24,23,7,25,0,OPEN,OPEN,15
+185,323078,Simulated Game,regular,8,Late Game,5,Under Pressure,39,-9,Open,1,OPEN,OPEN,16,10,12,21,0,25,OPEN,OPEN,OPEN,14
+186,327682,Simulated Game,strong,12,True Endgame,1,Dead,40,-17,Zeroed,4,OPEN,6,8,10,12,27,29,25,30,40,0,10
+187,327714,Simulated Game,regular,11,True Endgame,2,On Pace,40,1,Zeroed,2,OPEN,6,12,20,OPEN,19,29,25,30,40,0,19
+188,330380,Simulated Game,strong,8,Late Game,5,On Pace,40,-2,Open,0,2,OPEN,OPEN,20,18,7,OPEN,25,OPEN,40,OPEN,14
+189,331010,Simulated Game,messy,9,Late Game,4,Dead,40,-17,Open,4,OPEN,6,8,10,12,27,0,OPEN,30,OPEN,OPEN,19
+190,335880,Simulated Game,regular,12,True Endgame,1,Dead,41,-10,Zeroed,2,6,6,OPEN,15,12,16,26,25,30,40,0,21
+191,337922,Simulated Game,regular,11,True Endgame,2,Dead,41,-16,Open,1,OPEN,6,12,10,12,19,18,25,30,0,OPEN,13
+192,338464,Simulated Game,messy,10,Late Game,3,On Pace,41,-4,Open,2,4,9,16,10,OPEN,10,14,25,OPEN,0,OPEN,23
+193,344096,Simulated Game,regular,12,True Endgame,1,On Pace,42,-3,Zeroed,2,2,6,12,20,OPEN,19,29,25,30,40,0,19
+194,346113,Simulated Game,regular,11,True Endgame,2,Dead,42,-18,Open,OPEN,4,12,16,10,0,28,29,25,30,40,OPEN,20
+195,346128,Simulated Game,regular,11,True Endgame,2,On Pace,42,-6,Open,2,4,6,12,OPEN,18,14,18,25,30,0,OPEN,17
+196,346144,Simulated Game,strong,11,True Endgame,2,On Pace,42,-3,Open,4,4,6,8,20,OPEN,20,26,25,30,0,OPEN,17
+197,347401,Simulated Game,messy,8,Late Game,5,On Pace,42,-6,Open,OPEN,2,6,OPEN,10,24,12,0,OPEN,30,OPEN,OPEN,14
+198,348118,Simulated Game,regular,4,Midgame,9,Ahead,42,9,Open,0,OPEN,OPEN,12,OPEN,30,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,18
+199,353282,Simulated Game,regular,11,True Endgame,2,Dead,43,-14,Zeroed,3,OPEN,9,4,15,12,20,16,25,30,OPEN,0,20
+200,354320,Simulated Game,regular,11,True Endgame,2,On Pace,43,-5,Open,1,4,6,8,OPEN,24,20,22,25,30,0,OPEN,21
+201,361608,Simulated Game,regular,10,Late Game,3,On Pace,44,-7,Zeroed,3,4,9,OPEN,10,18,20,OPEN,25,30,OPEN,0,12
+202,363680,Simulated Game,strong,9,Late Game,4,On Pace,44,-1,Open,0,2,6,16,20,OPEN,12,OPEN,25,30,OPEN,OPEN,17
+203,369793,Simulated Game,messy,10,Late Game,3,Dead,45,-15,Zeroed,OPEN,2,6,8,5,24,20,OPEN,25,30,OPEN,0,20
+204,370049,Simulated Game,messy,9,Late Game,4,Dead,45,-15,Zeroed,OPEN,2,6,8,5,24,20,OPEN,OPEN,30,OPEN,0,20
+205,370696,Simulated Game,strong,11,True Endgame,2,On Pace,45,-6,Open,3,6,3,OPEN,15,18,14,0,25,30,40,OPEN,18
+206,375495,Curated Edge Case,curated,5,Midgame,8,On Pace,45,0,Open,OPEN,OPEN,OPEN,12,15,18,OPEN,OPEN,25,OPEN,40,OPEN,OPEN
+207,375817,Simulated Game,messy,8,Late Game,5,On Pace,45,-3,Open,OPEN,4,3,OPEN,20,18,20,0,25,30,OPEN,OPEN,OPEN
+208,376768,Curated Edge Case,curated,6,Midgame,7,Dead,45,-18,Open,0,0,9,8,10,18,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+209,376775,Curated Edge Case,curated,3,Opening,10,On Pace,45,0,Open,OPEN,OPEN,OPEN,12,15,18,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+210,376800,Curated Edge Case,curated,5,Midgame,8,On Pace,45,0,Open,3,6,9,12,15,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN
+211,376968,Simulated Game,strong,11,True Endgame,2,On Pace,46,-5,Zeroed,2,4,6,OPEN,10,24,13,OPEN,25,30,40,0,22
+212,377986,Simulated Game,regular,10,Late Game,3,Dead,46,-11,Zeroed,1,OPEN,6,12,15,12,20,OPEN,25,30,OPEN,0,19
+213,378888,Simulated Game,messy,11,True Endgame,2,On Pace,46,-5,Open,0,0,6,OPEN,10,30,0,0,0,0,0,OPEN,17
+214,379926,Simulated Game,regular,8,Late Game,5,Ahead,46,13,Open,0,OPEN,OPEN,16,OPEN,30,0,20,25,30,OPEN,OPEN,17
+215,379927,Simulated Game,regular,7,Midgame,6,Ahead,46,16,Open,OPEN,OPEN,OPEN,16,OPEN,30,0,20,25,30,OPEN,OPEN,17
+216,380183,Simulated Game,regular,6,Midgame,7,Ahead,46,16,Open,OPEN,OPEN,OPEN,16,OPEN,30,0,20,OPEN,30,OPEN,OPEN,17
+217,380695,Simulated Game,regular,5,Midgame,8,Ahead,46,16,Open,OPEN,OPEN,OPEN,16,OPEN,30,0,20,OPEN,OPEN,OPEN,OPEN,17
+218,385031,Simulated Game,regular,10,Late Game,3,On Pace,47,2,Zeroed,OPEN,OPEN,OPEN,8,15,24,21,29,25,30,40,0,13
+219,385540,Simulated Game,strong,11,True Endgame,2,Dead,47,-7,Zeroed,1,6,OPEN,12,10,18,20,12,25,OPEN,40,0,17
+220,394272,Simulated Game,strong,11,True Endgame,2,On Pace,48,3,Zeroed,1,6,9,12,20,OPEN,22,17,25,30,OPEN,0,19
+221,394880,Simulated Game,regular,10,Late Game,3,Dead,48,-15,Zeroed,1,2,6,16,5,18,24,OPEN,25,OPEN,OPEN,0,21
+222,395268,Simulated Game,regular,11,True Endgame,2,On Pace,48,-6,Open,1,2,OPEN,12,15,18,25,0,25,30,40,OPEN,16
+223,396288,Simulated Game,regular,11,True Endgame,2,Dead,48,-15,Open,1,6,12,12,5,12,13,0,25,30,OPEN,OPEN,23
+224,402441,Simulated Game,strong,10,Late Game,3,On Pace,49,1,Zeroed,OPEN,4,6,OPEN,15,24,21,13,25,30,OPEN,0,23
+225,403712,Simulated Game,regular,11,True Endgame,2,Dead,49,-14,Open,1,2,6,12,10,18,25,0,OPEN,30,40,OPEN,24
+226,411664,Simulated Game,regular,11,True Endgame,2,On Pace,50,2,Open,3,6,9,8,OPEN,24,17,0,25,30,40,OPEN,25
+227,417797,Simulated Game,regular,11,True Endgame,2,On Pace,51,0,Zeroed,OPEN,4,OPEN,8,15,24,21,29,25,30,40,0,13
+228,419842,Simulated Game,regular,11,True Endgame,2,Dead,51,-6,Open,3,OPEN,3,12,15,18,7,0,25,30,40,OPEN,17
+229,423425,Simulated Game,messy,9,Late Game,4,Dead,51,-9,Zeroed,OPEN,2,9,8,20,12,16,23,25,OPEN,OPEN,0,OPEN
+230,425988,Simulated Game,regular,12,True Endgame,1,On Pace,52,-2,Zeroed,1,4,OPEN,8,15,24,21,29,25,30,40,0,13
+231,427652,Simulated Game,regular,9,Late Game,4,On Pace,52,-2,Zeroed,2,2,OPEN,16,20,12,22,OPEN,25,OPEN,OPEN,0,19
+232,428033,Simulated Game,strong,11,True Endgame,2,Dead,52,-8,Open,OPEN,0,6,12,10,24,17,23,25,30,40,OPEN,23
+233,435344,Simulated Game,strong,10,Late Game,3,On Pace,53,5,Zeroed,1,4,12,12,OPEN,24,25,OPEN,25,30,OPEN,0,18
+234,442372,Simulated Game,strong,12,True Endgame,1,On Pace,54,0,Zeroed,2,4,OPEN,16,20,12,14,21,25,30,40,0,14
+235,443656,Simulated Game,regular,10,Late Game,3,On Pace,54,3,Zeroed,1,2,12,OPEN,15,24,20,23,OPEN,30,OPEN,0,18
+236,444418,Simulated Game,strong,11,True Endgame,2,On Pace,54,-3,Open,2,OPEN,6,12,10,24,15,23,25,30,0,OPEN,25
+237,450690,Simulated Game,messy,11,True Endgame,2,On Pace,55,-2,Zeroed,1,OPEN,15,12,15,12,8,OPEN,25,30,40,0,19
+238,460930,Simulated Game,messy,10,Late Game,3,On Pace,56,-1,Open,0,OPEN,9,8,15,24,23,OPEN,25,30,40,OPEN,18
+239,469000,Simulated Game,strong,11,True Endgame,2,On Pace,57,6,Open,4,8,12,OPEN,15,18,6,0,25,30,40,OPEN,24
+240,476224,Simulated Game,strong,11,True Endgame,2,Dead,58,-5,Zeroed,3,2,6,8,15,24,OPEN,22,25,30,OPEN,0,27
+241,476416,Simulated Game,regular,11,True Endgame,2,Dead,58,-5,Zeroed,1,2,12,4,15,24,20,23,OPEN,30,OPEN,0,18
+242,493696,Simulated Game,strong,11,True Endgame,2,Dead,60,-3,Open,4,2,9,12,15,18,18,OPEN,25,0,40,OPEN,20
+243,495107,Simulated Game,regular,8,Late Game,5,On Pace,60,6,Open,OPEN,OPEN,9,12,15,24,12,0,25,OPEN,OPEN,OPEN,23
+244,509952,Simulated Game,regular,12,True Endgame,1,Dead,62,-1,Open,2,4,12,16,10,18,22,0,25,30,40,OPEN,17
+245,510466,Simulated Game,regular,10,Late Game,3,On Pace,62,5,Open,3,OPEN,9,16,10,24,11,0,25,OPEN,40,OPEN,26
+246,510976,Simulated Game,regular,11,True Endgame,2,Dead,62,-1,Open,0,2,6,16,20,18,17,6,25,30,OPEN,OPEN,21
+247,516098,Simulated Game,regular,12,True Endgame,1,Earned,64,7,Zeroed,0,OPEN,9,16,15,24,14,14,25,0,0,0,19
+248,516608,Simulated Game,regular,12,True Endgame,1,Earned,64,1,Zeroed,3,2,9,16,10,24,11,0,25,OPEN,40,0,26
+249,517120,Simulated Game,regular,12,True Endgame,1,Earned,65,2,Zeroed,2,2,9,8,20,24,21,0,25,30,OPEN,0,9
+250,517248,Simulated Game,strong,11,True Endgame,2,Earned,66,3,Zeroed,1,4,9,8,20,24,14,OPEN,25,30,OPEN,0,15
+251,517376,Simulated Game,regular,11,True Endgame,2,Earned,65,2,Zeroed,2,2,9,8,20,24,21,0,OPEN,30,OPEN,0,9
+252,518144,Simulated Game,regular,12,True Endgame,1,Earned,63,0,Open,3,2,6,8,20,24,23,9,25,30,0,OPEN,18
+253,518146,Simulated Game,regular,11,True Endgame,2,Earned,64,7,Open,0,OPEN,9,16,15,24,14,14,25,0,0,OPEN,19
+254,518272,Simulated Game,regular,11,True Endgame,2,Earned,65,2,Open,0,0,9,12,20,24,15,OPEN,25,30,0,OPEN,18
+255,518656,Simulated Game,regular,11,True Endgame,2,Earned,64,1,Open,3,2,9,16,10,24,11,0,25,OPEN,40,OPEN,26
+256,519168,Simulated Game,regular,11,True Endgame,2,Earned,67,4,Open,3,8,6,16,10,24,27,0,0,30,OPEN,OPEN,23
+257,519170,Simulated Game,regular,10,Late Game,3,Earned,64,7,Open,0,OPEN,9,16,15,24,14,14,25,0,OPEN,OPEN,19
+258,519296,Simulated Game,regular,10,Late Game,3,Earned,65,2,Open,0,0,9,12,20,24,15,OPEN,25,30,OPEN,OPEN,18
+259,519297,Simulated Game,regular,9,Late Game,4,Earned,64,4,Open,OPEN,8,6,16,10,24,27,OPEN,0,30,OPEN,OPEN,23
+260,519424,Simulated Game,regular,10,Late Game,3,Earned,65,2,Open,2,2,9,8,20,24,21,0,OPEN,30,OPEN,OPEN,9
+261,519553,Simulated Game,strong,8,Late Game,5,Earned,69,9,Open,OPEN,8,6,16,15,24,16,OPEN,OPEN,30,OPEN,OPEN,25
+262,519557,Simulated Game,strong,7,Midgame,6,Earned,63,12,Open,OPEN,8,OPEN,16,15,24,16,OPEN,OPEN,30,OPEN,OPEN,25
+263,519680,Simulated Game,regular,10,Late Game,3,Earned,63,0,Open,3,2,6,8,20,24,23,9,25,OPEN,OPEN,OPEN,18
+264,519682,Simulated Game,regular,9,Late Game,4,Earned,64,7,Open,0,OPEN,9,16,15,24,14,14,25,OPEN,OPEN,OPEN,19
+265,519808,Simulated Game,regular,9,Late Game,4,Earned,65,2,Open,0,0,9,12,20,24,15,OPEN,25,OPEN,OPEN,OPEN,18
+266,519809,Simulated Game,regular,8,Late Game,5,Earned,64,4,Open,OPEN,8,6,16,10,24,27,OPEN,0,OPEN,OPEN,OPEN,23
+267,520065,Simulated Game,regular,7,Midgame,6,Earned,64,4,Open,OPEN,8,6,16,10,24,27,OPEN,OPEN,OPEN,OPEN,OPEN,23
+268,525502,Simulated Game,strong,6,Midgame,7,On Pace,0,-3,Live 50,0,OPEN,OPEN,OPEN,OPEN,OPEN,19,OPEN,25,30,OPEN,50,19
+269,525563,Simulated Game,messy,5,Midgame,8,Under Pressure,0,-9,Live 50,OPEN,OPEN,0,OPEN,OPEN,OPEN,OPEN,OPEN,25,30,OPEN,50,9
+270,525623,Simulated Game,messy,6,Midgame,7,Under Pressure,0,-12,Live 50,OPEN,OPEN,OPEN,0,OPEN,OPEN,18,27,OPEN,30,OPEN,50,16
+271,525758,Simulated Game,strong,5,Midgame,8,On Pace,0,-3,Live 50,0,OPEN,OPEN,OPEN,OPEN,OPEN,8,OPEN,OPEN,30,OPEN,50,10
+272,525819,Simulated Game,messy,4,Midgame,9,Under Pressure,0,-9,Live 50,OPEN,OPEN,0,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,30,OPEN,50,9
+273,525822,Simulated Game,strong,4,Midgame,9,On Pace,0,-3,Live 50,0,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,30,OPEN,50,10
+274,529719,Simulated Game,messy,5,Midgame,8,Under Pressure,0,-12,Live 50,OPEN,OPEN,OPEN,0,OPEN,OPEN,18,27,OPEN,30,OPEN,50,OPEN
+275,529915,Simulated Game,messy,3,Opening,10,Under Pressure,0,-9,Live 50,OPEN,OPEN,0,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,30,OPEN,50,OPEN
+276,530231,Simulated Game,messy,4,Midgame,9,Under Pressure,0,-12,Live 50,OPEN,OPEN,OPEN,0,OPEN,OPEN,18,27,OPEN,OPEN,OPEN,50,OPEN
+277,550008,Simulated Game,regular,8,Late Game,5,Under Pressure,3,-15,Live 50,1,2,0,OPEN,OPEN,OPEN,OPEN,11,25,30,OPEN,50,21
+278,555006,Curated Edge Case,curated,2,Opening,11,On Pace,3,0,Live 50,3,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,50,OPEN
+279,557244,Simulated Game,strong,8,Late Game,5,On Pace,4,-5,Live 50,0,4,OPEN,OPEN,OPEN,OPEN,21,OPEN,25,30,40,50,21
+280,573689,Simulated Game,messy,7,Midgame,6,Under Pressure,6,-9,Live 50,OPEN,0,6,OPEN,OPEN,OPEN,OPEN,OPEN,25,30,40,50,15
+281,575418,Simulated Game,regular,5,Midgame,8,On Pace,6,-6,Live 50,0,OPEN,6,OPEN,OPEN,OPEN,23,OPEN,OPEN,OPEN,OPEN,50,12
+282,579581,Curated Edge Case,curated,2,Opening,11,On Pace,6,0,Live 50,OPEN,6,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,50,OPEN
+283,599481,Simulated Game,strong,6,Midgame,7,On Pace,9,-6,Live 50,OPEN,0,9,OPEN,OPEN,OPEN,24,OPEN,OPEN,30,OPEN,50,24
+284,603577,Simulated Game,strong,5,Midgame,8,On Pace,9,-6,Live 50,OPEN,0,9,OPEN,OPEN,OPEN,24,OPEN,OPEN,30,OPEN,50,OPEN
+285,604089,Simulated Game,strong,4,Midgame,9,On Pace,9,-6,Live 50,OPEN,0,9,OPEN,OPEN,OPEN,24,OPEN,OPEN,OPEN,OPEN,50,OPEN
+286,604155,Simulated Game,messy,2,Opening,11,On Pace,9,0,Live 50,OPEN,OPEN,9,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,50,OPEN
+287,606382,Simulated Game,strong,8,Late Game,5,Under Pressure,10,-8,Live 50,0,OPEN,OPEN,OPEN,10,OPEN,17,OPEN,25,30,40,50,14
+288,606637,Simulated Game,strong,7,Midgame,6,Under Pressure,10,-11,Live 50,OPEN,0,OPEN,OPEN,10,OPEN,9,OPEN,OPEN,30,40,50,8
+289,607915,Simulated Game,regular,6,Midgame,7,Under Pressure,10,-14,Live 50,OPEN,OPEN,0,OPEN,10,OPEN,20,OPEN,25,OPEN,OPEN,50,20
+290,607918,Simulated Game,regular,6,Midgame,7,Under Pressure,10,-8,Live 50,0,OPEN,OPEN,OPEN,10,OPEN,17,OPEN,25,OPEN,OPEN,50,12
+291,615864,Simulated Game,strong,7,Midgame,6,On Pace,11,-7,Live 50,0,2,9,OPEN,OPEN,OPEN,24,OPEN,OPEN,30,OPEN,50,15
+292,616114,Simulated Game,strong,7,Midgame,6,Under Pressure,11,-13,Live 50,0,OPEN,3,8,OPEN,OPEN,11,OPEN,25,OPEN,OPEN,50,17
+293,616376,Simulated Game,strong,6,Midgame,7,On Pace,11,-7,Live 50,0,2,9,OPEN,OPEN,OPEN,24,OPEN,OPEN,OPEN,OPEN,50,15
+294,623669,Simulated Game,strong,8,Late Game,5,On Pace,12,-6,Live 50,OPEN,0,OPEN,12,OPEN,OPEN,18,22,25,30,OPEN,50,15
+295,623797,Simulated Game,strong,7,Midgame,6,On Pace,12,-6,Live 50,OPEN,0,OPEN,12,OPEN,OPEN,18,OPEN,25,30,OPEN,50,15
+296,624056,Simulated Game,strong,7,Midgame,6,On Pace,12,-6,Live 50,3,0,9,OPEN,OPEN,OPEN,24,OPEN,OPEN,30,OPEN,50,24
+297,624286,Simulated Game,strong,6,Midgame,7,Under Pressure,12,-9,Live 50,0,OPEN,OPEN,OPEN,OPEN,12,20,OPEN,25,OPEN,OPEN,50,22
+298,624309,Simulated Game,strong,6,Midgame,7,On Pace,12,-6,Live 50,OPEN,0,OPEN,12,OPEN,OPEN,18,OPEN,25,OPEN,OPEN,50,15
+299,624375,Curated Edge Case,curated,4,Midgame,9,On Pace,12,0,Live 50,OPEN,OPEN,OPEN,12,OPEN,OPEN,OPEN,OPEN,25,OPEN,OPEN,50,22
+300,627997,Simulated Game,regular,6,Midgame,7,Under Pressure,12,-12,Live 50,OPEN,0,OPEN,OPEN,OPEN,12,24,26,OPEN,30,OPEN,50,OPEN
+301,628189,Simulated Game,regular,4,Midgame,9,Under Pressure,12,-12,Live 50,OPEN,0,OPEN,OPEN,OPEN,12,OPEN,OPEN,OPEN,30,OPEN,50,OPEN
+302,628701,Simulated Game,regular,3,Opening,10,Under Pressure,12,-12,Live 50,OPEN,0,OPEN,OPEN,OPEN,12,OPEN,OPEN,OPEN,OPEN,OPEN,50,OPEN
+303,628727,Curated Edge Case,curated,2,Opening,11,On Pace,12,0,Live 50,OPEN,OPEN,OPEN,12,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,50,OPEN
+304,640552,Simulated Game,messy,9,Late Game,4,Under Pressure,14,-19,Live 50,1,0,3,OPEN,10,OPEN,15,19,25,OPEN,OPEN,50,17
+305,653231,Curated Edge Case,curated,3,Opening,10,On Pace,15,0,Live 50,OPEN,OPEN,OPEN,OPEN,15,OPEN,24,OPEN,OPEN,OPEN,OPEN,50,OPEN
+306,653295,Curated Edge Case,curated,2,Opening,11,On Pace,15,0,Live 50,OPEN,OPEN,OPEN,OPEN,15,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,50,OPEN
+307,665230,Simulated Game,regular,7,Midgame,6,Dead,17,-19,Live 50,0,OPEN,OPEN,OPEN,5,12,27,OPEN,25,OPEN,OPEN,50,14
+308,672230,Simulated Game,strong,7,Midgame,6,Under Pressure,18,-12,Live 50,0,OPEN,OPEN,8,10,OPEN,OPEN,OPEN,OPEN,30,40,50,18
+309,673648,Simulated Game,regular,7,Midgame,6,Under Pressure,18,-12,Live 50,1,0,9,8,OPEN,OPEN,OPEN,26,OPEN,OPEN,OPEN,50,12
+310,673754,Simulated Game,regular,5,Midgame,8,Under Pressure,18,-12,Live 50,0,OPEN,6,OPEN,OPEN,12,OPEN,OPEN,OPEN,OPEN,OPEN,50,14
+311,673784,Curated Edge Case,curated,5,Midgame,8,On Pace,18,0,Live 50,3,6,9,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,OPEN,50,24
+312,677855,Simulated Game,regular,2,Opening,11,On Pace,18,0,Live 50,OPEN,OPEN,OPEN,OPEN,OPEN,18,OPEN,OPEN,OPEN,OPEN,OPEN,50,OPEN
+313,681634,Simulated Game,regular,8,Late Game,5,Dead,19,-20,Live 50,1,OPEN,0,8,10,OPEN,18,OPEN,25,OPEN,OPEN,50,21
+314,681640,Simulated Game,messy,8,Late Game,5,Under Pressure,19,-14,Live 50,3,6,0,OPEN,10,OPEN,17,OPEN,25,OPEN,OPEN,50,18
+315,689569,Simulated Game,strong,8,Late Game,5,Dead,20,-22,Live 50,OPEN,6,6,8,0,OPEN,26,OPEN,OPEN,30,OPEN,50,23
+316,698009,Simulated Game,strong,7,Midgame,6,Under Pressure,21,-12,Live 50,OPEN,0,9,OPEN,OPEN,12,21,OPEN,25,OPEN,OPEN,50,18
+317,702376,Simulated Game,messy,6,Midgame,7,Under Pressure,21,-12,Live 50,2,4,0,OPEN,15,OPEN,23,OPEN,OPEN,OPEN,OPEN,50,OPEN
+318,705200,Simulated Game,strong,9,Late Game,4,Under Pressure,22,-8,Live 50,1,0,9,12,OPEN,OPEN,22,OPEN,25,OPEN,40,50,22
+319,706343,Simulated Game,regular,6,Midgame,7,On Pace,22,-5,Live 50,OPEN,OPEN,OPEN,12,10,OPEN,11,0,OPEN,OPEN,OPEN,50,19
+320,714160,Simulated Game,strong,8,Late Game,5,On Pace,23,-7,Live 50,0,2,9,12,OPEN,OPEN,24,OPEN,OPEN,30,OPEN,50,15
+321,714392,Simulated Game,strong,8,Late Game,5,Under Pressure,23,-13,Live 50,1,4,0,OPEN,OPEN,18,23,OPEN,25,OPEN,OPEN,50,17
+322,714516,Simulated Game,strong,8,Late Game,5,Under Pressure,23,-16,Live 50,3,0,OPEN,8,OPEN,12,17,12,OPEN,OPEN,OPEN,50,25
+323,722075,Simulated Game,messy,7,Midgame,6,On Pace,24,-3,Live 50,OPEN,OPEN,0,OPEN,OPEN,24,22,OPEN,25,30,OPEN,50,9
+324,726297,Simulated Game,regular,7,Midgame,6,Under Pressure,24,-9,Live 50,OPEN,0,12,OPEN,OPEN,12,24,26,OPEN,30,OPEN,50,OPEN
+325,730788,Simulated Game,regular,8,Late Game,5,Under Pressure,25,-11,Live 50,0,2,OPEN,8,15,OPEN,20,OPEN,25,OPEN,OPEN,50,26
+326,735136,Simulated Game,messy,7,Midgame,6,Dead,25,-20,Live 50,2,4,0,4,15,OPEN,23,OPEN,OPEN,OPEN,OPEN,50,OPEN
+327,737920,Simulated Game,strong,11,True Endgame,2,Dead,26,-37,Live 50,1,2,6,0,5,12,13,OPEN,25,OPEN,40,50,15
+328,738689,Simulated Game,strong,9,Late Game,4,Dead,26,-34,Live 50,OPEN,6,6,8,0,6,26,OPEN,OPEN,30,OPEN,50,23
+329,746528,Simulated Game,strong,11,True Endgame,2,Dead,27,-18,Live 50,1,2,6,8,10,OPEN,11,0,25,30,OPEN,50,26
+330,747409,Simulated Game,strong,7,Midgame,6,Dead,27,-18,Live 50,OPEN,4,3,8,OPEN,12,0,OPEN,OPEN,OPEN,OPEN,50,14
+331,747410,Simulated Game,regular,7,Midgame,6,Dead,27,-15,Live 50,1,OPEN,0,8,OPEN,18,22,OPEN,OPEN,OPEN,OPEN,50,26
+332,753680,Simulated Game,strong,12,True Endgame,1,Dead,28,-20,Live 50,0,2,6,8,OPEN,12,14,23,25,30,40,50,17
+333,755094,Simulated Game,strong,7,Midgame,6,On Pace,28,-5,Live 50,0,OPEN,OPEN,16,OPEN,12,25,OPEN,OPEN,30,OPEN,50,25
+334,755360,Simulated Game,regular,9,Late Game,4,Dead,28,-17,Live 50,1,0,9,8,10,OPEN,20,OPEN,25,OPEN,OPEN,50,17
+335,761986,Simulated Game,messy,11,True Endgame,2,Dead,29,-28,Live 50,0,OPEN,3,4,10,12,28,OPEN,25,30,40,50,20
+336,763040,Simulated Game,strong,10,Late Game,3,Dead,29,-16,Live 50,1,6,0,12,10,OPEN,20,OPEN,25,30,OPEN,50,23
+337,770060,Simulated Game,regular,11,True Endgame,2,Under Pressure,30,-12,Live 50,3,0,OPEN,OPEN,15,12,27,13,25,30,40,50,22
+338,770066,Simulated Game,strong,11,True Endgame,2,Under Pressure,30,-12,Live 50,2,OPEN,0,16,OPEN,12,12,27,25,30,40,50,22
+339,770092,Curated Edge Case,curated,10,Late Game,3,On Pace,30,6,Live 50,0,10,OPEN,OPEN,20,OPEN,0,0,25,30,0,50,12
+340,770432,Simulated Game,messy,11,True Endgame,2,Dead,30,-33,Live 50,1,2,6,4,5,12,16,OPEN,OPEN,30,0,50,23
+341,771988,Simulated Game,strong,7,Midgame,6,Under Pressure,30,-9,Live 50,0,4,OPEN,8,OPEN,18,20,OPEN,OPEN,OPEN,OPEN,50,13
+342,772052,Simulated Game,strong,6,Midgame,7,Under Pressure,30,-9,Live 50,0,4,OPEN,8,OPEN,18,OPEN,OPEN,OPEN,OPEN,OPEN,50,13
+343,778244,Simulated Game,strong,12,True Endgame,1,Dead,31,-23,Live 50,1,0,OPEN,8,10,12,16,11,25,30,40,50,13
+344,786688,Simulated Game,messy,12,True Endgame,1,Dead,32,-31,Live 50,1,2,3,4,10,12,15,18,OPEN,30,0,50,27
+345,787200,Simulated Game,messy,11,True Endgame,2,Dead,32,-31,Live 50,1,2,3,4,10,12,15,18,OPEN,OPEN,0,50,27
+346,787478,Simulated Game,strong,9,Late Game,4,On Pace,32,-1,Live 50,0,OPEN,OPEN,8,OPEN,24,19,16,25,30,OPEN,50,13
+347,787602,Simulated Game,strong,9,Late Game,4,Under Pressure,32,-10,Live 50,0,OPEN,6,8,OPEN,18,12,OPEN,25,30,OPEN,50,17
+348,787666,Simulated Game,strong,8,Late Game,5,Under Pressure,32,-10,Live 50,0,OPEN,6,8,OPEN,18,OPEN,OPEN,25,30,OPEN,50,17
+349,788178,Simulated Game,strong,7,Midgame,6,Under Pressure,32,-10,Live 50,0,OPEN,6,8,OPEN,18,OPEN,OPEN,25,OPEN,OPEN,50,17
+350,788437,Simulated Game,regular,5,Midgame,8,On Pace,32,-4,Live 50,OPEN,8,OPEN,0,OPEN,24,OPEN,OPEN,OPEN,OPEN,OPEN,50,26
+351,794633,Simulated Game,messy,11,True Endgame,2,Dead,33,-15,Live 50,OPEN,0,6,OPEN,15,12,19,22,25,30,40,50,15
+352,794656,Simulated Game,messy,12,True Endgame,1,Under Pressure,33,-12,Live 50,0,0,6,12,15,OPEN,17,0,0,30,0,50,26
+353,794784,Simulated Game,messy,11,True Endgame,2,Under Pressure,33,-12,Live 50,0,0,6,12,15,OPEN,17,OPEN,0,30,0,50,26
+354,795680,Simulated Game,strong,11,True Endgame,2,Under Pressure,33,-12,Live 50,0,2,9,12,10,OPEN,24,24,25,30,OPEN,50,15
+355,795808,Simulated Game,strong,10,Late Game,3,Under Pressure,33,-12,Live 50,0,2,9,12,10,OPEN,24,OPEN,25,30,OPEN,50,15
+356,796050,Simulated Game,strong,8,Late Game,5,Under Pressure,33,-9,Live 50,0,OPEN,9,12,OPEN,12,17,OPEN,OPEN,30,OPEN,50,17
+357,796612,Simulated Game,regular,7,Midgame,6,Dead,33,-21,Live 50,0,4,OPEN,12,5,12,OPEN,OPEN,OPEN,OPEN,OPEN,50,26
+358,802824,Simulated Game,messy,12,True Endgame,1,Dead,34,-17,Live 50,1,0,6,OPEN,15,12,19,22,25,30,40,50,15
+359,812688,Simulated Game,strong,9,Late Game,4,Dead,35,-13,Live 50,1,4,0,12,OPEN,18,23,OPEN,25,OPEN,OPEN,50,17
+360,812704,Simulated Game,strong,9,Late Game,4,Under Pressure,35,-10,Live 50,2,0,9,4,20,OPEN,26,OPEN,25,OPEN,OPEN,50,22
+361,819329,Simulated Game,strong,11,True Endgame,2,Dead,36,-24,Live 50,OPEN,0,6,8,10,12,16,OPEN,25,30,40,50,18
+362,820374,Simulated Game,strong,8,Late Game,5,On Pace,36,3,Live 50,0,OPEN,OPEN,12,OPEN,24,21,OPEN,25,30,OPEN,50,25
+363,820497,Simulated Game,regular,9,Late Game,4,Under Pressure,36,-9,Live 50,OPEN,0,12,12,OPEN,12,24,26,OPEN,30,OPEN,50,17
+364,820624,Simulated Game,strong,9,Late Game,4,Dead,36,-12,Live 50,0,4,6,8,OPEN,18,20,OPEN,OPEN,30,OPEN,50,13
+365,821121,Simulated Game,strong,8,Late Game,5,Dead,36,-24,Live 50,OPEN,0,6,8,10,12,11,OPEN,OPEN,OPEN,OPEN,50,14
+366,835624,Curated Edge Case,curated,11,True Endgame,2,On Pace,38,5,Live 50,2,6,15,OPEN,15,OPEN,26,28,0,0,0,50,29
+367,836759,Simulated Game,strong,7,Midgame,6,Ahead,38,8,Live 50,OPEN,OPEN,OPEN,8,OPEN,30,17,OPEN,25,30,OPEN,50,17
+368,837131,Simulated Game,strong,8,Late Game,5,On Pace,38,-4,Live 50,OPEN,OPEN,0,OPEN,20,18,18,13,25,OPEN,OPEN,50,20
+369,837591,Simulated Game,strong,4,Midgame,9,Ahead,38,8,Live 50,OPEN,OPEN,OPEN,8,OPEN,30,OPEN,OPEN,OPEN,OPEN,OPEN,50,23
+370,845186,Simulated Game,strong,9,Late Game,4,Dead,39,-18,Live 50,0,OPEN,9,8,10,12,23,OPEN,OPEN,30,OPEN,50,21
+371,851985,Simulated Game,regular,11,True Endgame,2,On Pace,40,-5,Live 50,OPEN,2,6,8,OPEN,24,20,19,25,30,0,50,14
+372,852480,Simulated Game,strong,12,True Endgame,1,Dead,40,-23,Live 50,2,2,6,4,20,6,12,18,25,OPEN,0,50,17
+373,860176,Simulated Game,regular,12,True Endgame,1,On Pace,41,-7,Live 50,1,2,6,8,OPEN,24,20,19,25,30,0,50,14
+374,861465,Simulated Game,strong,8,Late Game,5,Ahead,41,8,Live 50,OPEN,8,9,OPEN,OPEN,24,25,21,OPEN,30,OPEN,50,21
+375,869897,Simulated Game,strong,9,Late Game,4,On Pace,42,-6,Live 50,OPEN,4,0,OPEN,20,18,18,13,25,OPEN,OPEN,50,20
+376,877702,Simulated Game,strong,9,Late Game,4,On Pace,43,-5,Live 50,1,OPEN,OPEN,20,10,12,0,OPEN,25,30,OPEN,50,16
+377,884772,Curated Edge Case,curated,11,True Endgame,2,Ahead,44,8,Live 50,3,8,OPEN,8,25,OPEN,0,0,25,0,0,50,22
+378,884864,Simulated Game,strong,12,True Endgame,1,Dead,44,-19,Live 50,2,4,6,4,10,18,18,OPEN,25,30,0,50,24
+379,885006,Simulated Game,regular,9,Late Game,4,Ahead,44,8,Live 50,0,OPEN,OPEN,OPEN,20,24,25,26,OPEN,30,40,50,21
+380,885007,Simulated Game,regular,8,Late Game,5,Ahead,44,11,Live 50,OPEN,OPEN,OPEN,OPEN,20,24,25,26,OPEN,30,40,50,21
+381,885792,Simulated Game,regular,11,True Endgame,2,On Pace,44,-1,Live 50,3,6,9,16,10,OPEN,16,24,0,30,OPEN,50,18
+382,886016,Simulated Game,regular,11,True Endgame,2,Dead,44,-19,Live 50,1,6,3,12,10,12,11,0,OPEN,30,OPEN,50,19
+383,889880,Curated Edge Case,curated,9,Late Game,4,Ahead,44,8,Live 50,3,8,15,OPEN,OPEN,18,0,27,0,0,OPEN,50,OPEN
+384,894208,Simulated Game,strong,11,True Endgame,2,Dead,45,-18,Live 50,2,4,3,4,20,12,27,0,OPEN,30,OPEN,50,21
+385,901152,Simulated Game,strong,12,True Endgame,1,On Pace,46,1,Live 50,1,4,9,12,20,OPEN,22,0,25,30,40,50,15
+386,910483,Simulated Game,strong,8,Late Game,5,Ahead,47,8,Live 50,OPEN,OPEN,9,8,OPEN,30,17,OPEN,25,30,OPEN,50,17
+387,917514,Simulated Game,regular,11,True Endgame,2,On Pace,48,3,Live 50,2,OPEN,12,OPEN,10,24,16,14,25,30,0,50,18
+388,917642,Simulated Game,regular,10,Late Game,3,On Pace,48,3,Live 50,2,OPEN,12,OPEN,10,24,16,OPEN,25,30,0,50,18
+389,925704,Simulated Game,regular,12,True Endgame,1,On Pace,49,-2,Live 50,0,2,3,OPEN,20,24,25,26,25,30,40,50,21
+390,925832,Simulated Game,strong,11,True Endgame,2,On Pace,49,-2,Live 50,0,4,12,OPEN,15,18,21,OPEN,25,30,40,50,21
+391,925960,Simulated Game,regular,11,True Endgame,2,On Pace,49,-2,Live 50,0,2,3,OPEN,20,24,25,26,OPEN,30,40,50,21
+392,934144,Simulated Game,strong,12,True Endgame,1,Dead,50,-13,Live 50,1,2,6,8,15,18,10,25,OPEN,30,0,50,18
+393,942088,Simulated Game,strong,12,True Endgame,1,On Pace,51,0,Live 50,1,6,6,OPEN,20,18,14,0,25,30,40,50,21
+394,942344,Simulated Game,strong,11,True Endgame,2,On Pace,51,0,Live 50,1,6,6,OPEN,20,18,14,0,OPEN,30,40,50,21
+395,943250,Simulated Game,strong,9,Late Game,4,Ahead,51,9,Live 50,2,OPEN,9,16,OPEN,24,6,OPEN,25,30,OPEN,50,23
+396,958592,Simulated Game,strong,12,True Endgame,1,Dead,53,-10,Live 50,0,4,12,4,15,18,21,OPEN,25,30,40,50,21
+397,959496,Simulated Game,strong,11,True Endgame,2,On Pace,53,2,Live 50,2,8,9,OPEN,10,24,25,21,0,30,OPEN,50,21
+398,967200,Curated Edge Case,curated,11,True Endgame,2,Ahead,54,9,Live 50,2,10,12,20,10,OPEN,20,0,25,OPEN,0,50,22
+399,968641,Simulated Game,strong,7,Midgame,6,Dead,54,-6,Live 50,OPEN,0,6,8,10,30,OPEN,OPEN,OPEN,OPEN,OPEN,50,23
+400,974854,Curated Edge Case,curated,11,True Endgame,2,On Pace,55,7,Live 50,2,OPEN,OPEN,20,15,18,21,30,0,0,40,50,21
+401,984576,Simulated Game,strong,11,True Endgame,2,Dead,56,-7,Live 50,3,4,9,12,10,18,15,25,0,OPEN,OPEN,50,19
+402,992384,Simulated Game,strong,11,True Endgame,2,Dead,57,-6,Live 50,3,0,9,8,25,12,19,OPEN,25,30,OPEN,50,21
+403,1015818,Curated Edge Case,curated,11,True Endgame,2,Ahead,60,15,Live 50,2,OPEN,9,OPEN,25,24,30,22,25,30,0,50,15
+404,1016192,Simulated Game,regular,11,True Endgame,2,Dead,60,-3,Live 50,0,4,6,12,20,18,14,OPEN,OPEN,30,40,50,15
+405,1024009,Curated Edge Case,curated,11,True Endgame,2,Ahead,61,13,Live 50,OPEN,2,15,OPEN,20,24,24,20,0,0,0,50,15
+406,1033216,Simulated Game,strong,12,True Endgame,1,Dead,62,-1,Live 50,1,4,6,12,15,24,11,0,25,30,OPEN,50,14
+407,1040388,Curated Edge Case,curated,12,True Endgame,1,Earned,63,9,Live 50,3,4,OPEN,12,20,24,21,0,25,0,40,50,18
+408,1040389,Curated Edge Case,curated,11,True Endgame,2,Earned,63,12,Live 50,OPEN,6,OPEN,20,25,12,0,30,0,0,40,50,12
+409,1040448,Curated Edge Case,curated,12,True Endgame,1,Earned,84,21,Live 50,4,8,12,16,20,24,OPEN,0,0,0,40,50,29
+410,1040512,Curated Edge Case,curated,12,True Endgame,1,Earned,64,1,Live 50,0,6,9,16,15,18,0,OPEN,0,0,40,50,26
+411,1040521,Curated Edge Case,curated,10,Late Game,3,Earned,65,17,Live 50,OPEN,8,12,OPEN,15,30,0,OPEN,0,30,40,50,21
+412,1040580,Curated Edge Case,curated,10,Late Game,3,Earned,64,10,Live 50,3,6,OPEN,16,15,24,OPEN,OPEN,0,0,0,50,28
+413,1040896,Curated Edge Case,curated,12,True Endgame,1,Earned,72,9,Live 50,2,8,12,12,20,18,27,0,0,OPEN,40,50,18
+414,1040903,Curated Edge Case,curated,9,Late Game,4,Earned,63,18,Live 50,OPEN,OPEN,OPEN,20,25,18,0,26,0,OPEN,40,50,20
+415,1041026,Curated Edge Case,curated,10,Late Game,3,Earned,64,7,Live 50,4,OPEN,12,8,10,30,24,OPEN,0,OPEN,0,50,26
+416,1041474,Curated Edge Case,curated,10,Late Game,3,Earned,65,8,Live 50,4,OPEN,6,16,15,24,OPEN,20,25,0,OPEN,50,17
+417,1041480,Curated Edge Case,curated,10,Late Game,3,Earned,77,26,Live 50,5,8,15,OPEN,25,24,OPEN,18,0,0,OPEN,50,12
+418,1042053,Curated Edge Case,curated,8,Late Game,5,Earned,63,12,Live 50,OPEN,4,OPEN,20,15,24,0,OPEN,0,OPEN,OPEN,50,28
+419,1044997,Curated Edge Case,curated,9,Late Game,4,Earned,63,12,Live 50,OPEN,4,OPEN,16,25,18,30,0,0,OPEN,0,50,OPEN
