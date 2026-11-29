@@ -1,1 +1,0 @@
-v44.0 - add saved Weekly games and versioned six-puzzle Daily
